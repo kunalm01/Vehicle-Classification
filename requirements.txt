@@ -1,4 +1,4 @@
-streamlit>=1.40
+streamlit>=1.50
 onnxruntime>=1.20
 numpy>=1.26
 pillow>=10
