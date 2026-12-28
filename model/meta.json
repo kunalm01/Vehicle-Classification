@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "aircraft",
+    "boat",
+    "bus",
+    "car",
+    "motorcycle",
+    "truck"
+  ],
+  "test_accuracy": 0.9285714285714286,
+  "test_images": 434,
+  "train_images": 1748,
+  "per_class": {
+    "aircraft": 0.8857142857142857,
+    "boat": 0.9875,
+    "bus": 0.9130434782608695,
+    "car": 0.8904109589041096,
+    "motorcycle": 0.9866666666666667,
+    "truck": 0.8955223880597015
+  }
+}

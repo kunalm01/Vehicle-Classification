@@ -1,10 +1,4 @@
-tensorflow>=2.16
-numpy
-opencv-python
-matplotlib
-seaborn
-scikit-learn
-tabulate
-scipy
-pillow
-kaggle
+streamlit>=1.40
+onnxruntime>=1.20
+numpy>=1.26
+pillow>=10

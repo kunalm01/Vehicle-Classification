@@ -1,6 +1,16 @@
 # Vehicle Multi-class Classification
 ![Alt Text](./gif_file.gif)
 
+## Try it
+`app.py` is a small web app: upload a photo and it names the vehicle. Run it with:
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The app uses a lighter model than the notebook's: a pretrained MobileNetV2 (from the ONNX model zoo, unchanged) with a small layer trained on this dataset by `train.py`. It was correct on **92.9%** of 434 images held back from training; trucks, aircraft and cars are its weakest classes (88 to 90%).
+
 ## Data Distribution
 ![Alt Text](./images/data.png)
 
@@ -37,7 +47,7 @@ The notebook (`Vehicle_Classification_.ipynb`) was written for Google Colab with
 1. Open the notebook in Colab and upload your own `kaggle.json` API token to `/content/`.
 2. Run all cells. The notebook downloads the dataset, trains the six models and evaluates them.
 
-To run it outside Colab, install the dependencies with `pip install -r requirements.txt`, download the dataset from the Kaggle link above, unzip it so the class folders are under `data/`, and skip the cells that move `kaggle.json`, download and unzip.
+To run it outside Colab, install the dependencies with `pip install -r requirements-notebook.txt`, download the dataset from the Kaggle link above, unzip it so the class folders are under `data/`, and skip the cells that move `kaggle.json`, download and unzip.
 
 The results above come from one run on a Mac CPU (about 35 minutes) with Python 3.12 and TensorFlow 2.22.
 
