@@ -9,7 +9,7 @@
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     D["<b>Data</b><br/>2,182 photos<br/>6 kinds"] --> P["<b>Prepare</b><br/>resize to<br/>224 × 224"]
     P --> A["<b>App model</b><br/>ready-made network<br/>+ one small layer"] --> R["<b>92.9% right</b><br/>434 held-back<br/>photos"]
     P --> N["<b>Notebook</b><br/>6 networks<br/>compared"] --> S["<b>98.2% right</b><br/>219 held-back<br/>photos"]
