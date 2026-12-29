@@ -65,7 +65,7 @@ cp model/mobilenetv2.onnx backbone.onnx
 python train.py data backbone.onnx
 ```
 
-**Notebook.** [`Vehicle_Classification_.ipynb`](Vehicle_Classification_.ipynb) was written for Google Colab with a GPU: upload your `kaggle.json` to `/content/` and run all cells. Elsewhere, install `requirements-notebook.txt` and skip the download and unzip cells. Training is not seeded, so scores change a little between runs.
+**Notebook.** [`Vehicle_Classification_.ipynb`](Vehicle_Classification_.ipynb) was written for Google Colab with a GPU: upload your `kaggle.json` to `/content/` and run all cells. Elsewhere, install `requirements-notebook.txt` and skip the cells that move `kaggle.json`, download and unzip. Training is not seeded, so scores change a little between runs.
 
 **Notebook results** on 219 test photos (split 70% training, 20% validation, 10% test):
 
